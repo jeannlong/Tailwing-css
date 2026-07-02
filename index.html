@@ -7,13 +7,13 @@
     <link rel="stylesheet" href="style.css">
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
-<body class="bg-[url('bg-hero.jpg')]">
+<body class="relative min-h-screen bg-[url('bg-hero.jpg')] bg-cover bg-center absolute inset-0 bg-black/60">
     <header class=" border-2 border-red-600 flex justify-between items-center px-5 py-3">
         <div class="flex">
-            <img class="h-[25px]" src="./logo.png" alt="Logo"><span class="text-yellow-300 text-2xl">RESTAURANT</span>
+            <img class= "h-[25px] relative" src="./logo.png" alt="Logo"><span class="text-yellow-300 text-2xl">RESTAURANT</span>
         </div>
-        <nav class="w-[45%] hidden lg:block">
-            <ul class="flex items-center justify-between ">
+        <nav class="w-[45%] hidden lg:block relative flex flex-col md:flex-row justify-between">
+            <ul class="flex items-center justify-between text-white font-bold">
             <li><a href="">HOME</a></li>
             <li><a href="">ABOUT</a></li>
             <li><a href="">SERVICES</a></li>
@@ -23,7 +23,17 @@
             <li><a class="bg-yellow-600 text-white font-bold px-3 py-2" href="">Book Table</a></li>
             </ul>  
         </nav>
-        <img class="border-2 border-red-600 h-[50px] lg:hidden" src="./icons8-menu-60 (1).png" alt="">
+        <img class="relative border-2 border-red-600 h-[50px] lg:hidden" src="./icons8-menu-60 (1).png" alt="">
     </header>
+    <section class=" relative flex flex-col lg:flex-row justify-between items-center px-5 py-10">
+            <div class="">
+                <h1 class="font-title text-white text-4xl md:text-6xl font-bold leading-tight mb-6 ">Enjoy Our Delicious Meal</h1>
+                <p class="text-white">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illo dolorem veritatis eveniet libero placeat ipsum possimus necessitatibus doloribus culpa autem at, enim ducimus fugiat magnam suscipit, voluptas nulla, voluptatibus quam.</p><br>
+                <a class=" relative bg-yellow-500 text-white px-4 py-3 " href="">Book Table</a>
+            </div>
+            <div class="relative ">
+                <img src="hero.png" alt="image-plat">
+            </div>
+     </section>
 </body>
 </html>
